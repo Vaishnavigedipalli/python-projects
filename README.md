@@ -1,9 +1,9 @@
 # Python Projects
 
-Na Python practice projects ikkada untayi.
+My Python practice projects are available here.
 
 ## 1. Number Guessing Game
-Computer 1 nunchi 100 lopala oka number anukuntundi.
-Manam guess cheyyali, correct ayye varaku hints vastayi.
+The computer selects a random number between 1 and 100.
+The user guesses the number with hints until the correct answer is found.
 
-**Use chesina concepts:** random, while loop, if-elif-else
+**Concepts used:** random module, while loop, if-elif-else
